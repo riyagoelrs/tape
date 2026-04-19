@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TAPÉ — One Dispenser. Every Formula.</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<nav id="nav">
+  <a href="index.html" class="nav-logo">TAPÉ</a>
+  <ul class="nav-links">
+    <li><a href="#how-it-works">How It Works</a></li>
+    <li><a href="#formulas">Formulas</a></li>
+    <li><a href="#device">The Device</a></li>
+  </ul>
+  <a href="preorder.html" class="nav-cta">Get Yours</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <span class="label">Introducing TAPÉ</span>
+    <h1>One dispenser.<br><span class="muted">Every formula.</span></h1>
+    <p>Buy the device once. Pop in whichever formula tape your skin needs that day — hydration, glow, firming, clarifying, or calm.</p>
+    <div class="hero-actions">
+      <a href="preorder.html" class="btn-dark">Reserve Yours</a>
+      <a href="#formulas" class="btn-outline">See Formulas</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <svg viewBox="0 0 480 540" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:440px;">
+      <defs>
+        <clipPath id="disp-clip"><rect x="200" y="60" width="80" height="265" rx="20"/></clipPath>
+        <clipPath id="cc0"><rect x="28"  y="418" width="56" height="100" rx="13"/></clipPath>
+        <clipPath id="cc1"><rect x="97"  y="418" width="56" height="100" rx="13"/></clipPath>
+        <clipPath id="cc2"><rect x="166" y="388" width="56" height="100" rx="13"/></clipPath>
+        <clipPath id="cc3"><rect x="235" y="418" width="56" height="100" rx="13"/></clipPath>
+        <clipPath id="cc4"><rect x="304" y="418" width="56" height="100" rx="13"/></clipPath>
+        <filter id="f-card"><feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#000" flood-opacity="0.07"/></filter>
+        <filter id="f-disp"><feDropShadow dx="0" dy="8" stdDeviation="22" flood-color="#000" flood-opacity="0.10"/></filter>
+      </defs>
+
+      <!-- Dispenser body -->
+      <rect x="200" y="60" width="80" height="265" rx="20"
+            fill="#F3F2F0" stroke="#DDDDD8" stroke-width="1.4" filter="url(#f-disp)"/>
+      <!-- CLEAR formula cap showing at top -->
+      <rect x="200" y="60" width="80" height="56" fill="#5A9EC0" clip-path="url(#disp-clip)"/>
+      <line x1="200" y1="116" x2="280" y2="116" stroke="#E8E8E4" stroke-width="1.2"/>
+      <!-- Roll window -->
+      <rect x="220" y="150" width="40" height="92" rx="6" fill="#EAEAE8" stroke="#E2E2DE" stroke-width="1" opacity="0.8"/>
+      <circle cx="240" cy="196" r="18" fill="none" stroke="#D8D8D4" stroke-width="1.3"/>
+      <circle cx="240" cy="196" r="7" fill="#D4D4D0"/>
+      <!-- Brand -->
+      <text x="240" y="282" text-anchor="middle" font-family="'Space Grotesk',sans-serif"
+            font-size="9.5" font-weight="700" letter-spacing="0.22em" fill="#C4C4C0">TAPÉ</text>
+      <!-- Output slot -->
+      <rect x="218" y="308" width="44" height="7" rx="3.5" fill="#DDDDD8"/>
+      <path d="M218,315 l3.5,6 l3.5,-5 l3.5,5 l3.5,-5 l3.5,5 l3.5,-5 l3.5,5 l3.5,-5 l3.5,5 l3.5,-5 l3.5,6"
+            fill="none" stroke="#C8C8C4" stroke-width="1.3" stroke-linejoin="round"/>
+      <!-- Tape strip -->
+      <rect x="229" y="325" width="22" height="64" rx="8" fill="#EEEEEC" stroke="#DDDDD8" stroke-width="1"/>
+      <line x1="222" y1="358" x2="258" y2="358" stroke="#D4D4D0" stroke-width="0.8" stroke-dasharray="2,3" opacity="0.8"/>
+      <line x1="222" y1="375" x2="258" y2="375" stroke="#D4D4D0" stroke-width="0.8" stroke-dasharray="2,3" opacity="0.55"/>
+
+      <!-- Pop-in indicator (CLEAR being inserted) -->
+      <line x1="194" y1="392" x2="194" y2="374" stroke="#BBBBBA" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="3,3"/>
+      <path d="M190,378 L194,368 L198,378" fill="none" stroke="#BBBBBA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- HYDRA -->
+      <rect x="28"  y="418" width="56" height="100" rx="13" fill="#F3F2F0" stroke="#DDDDD8" stroke-width="1.2" filter="url(#f-card)"/>
+      <rect x="28"  y="418" width="56" height="34"  fill="#6FB35C" clip-path="url(#cc0)"/>
+      <text x="56"  y="502" text-anchor="middle" font-family="'Space Grotesk',sans-serif" font-size="7" font-weight="700" letter-spacing="0.14em" fill="#AAAAAA">HYDRA</text>
+
+      <!-- GLOW -->
+      <rect x="97"  y="418" width="56" height="100" rx="13" fill="#F3F2F0" stroke="#DDDDD8" stroke-width="1.2" filter="url(#f-card)"/>
+      <rect x="97"  y="418" width="56" height="34"  fill="#D4A830" clip-path="url(#cc1)"/>
+      <text x="125" y="502" text-anchor="middle" font-family="'Space Grotesk',sans-serif" font-size="7" font-weight="700" letter-spacing="0.14em" fill="#AAAAAA">GLOW</text>
+
+      <!-- CLEAR (highlighted — being inserted) -->
+      <rect x="166" y="388" width="56" height="100" rx="13" fill="#F3F2F0" stroke="#5A9EC0" stroke-width="2" filter="url(#f-card)"/>
+      <rect x="166" y="388" width="56" height="34"  fill="#5A9EC0" clip-path="url(#cc2)"/>
+      <text x="194" y="472" text-anchor="middle" font-family="'Space Grotesk',sans-serif" font-size="7" font-weight="700" letter-spacing="0.14em" fill="#5A9EC0">CLEAR</text>
+
+      <!-- FIRM -->
+      <rect x="235" y="418" width="56" height="100" rx="13" fill="#F3F2F0" stroke="#DDDDD8" stroke-width="1.2" filter="url(#f-card)"/>
+      <rect x="235" y="418" width="56" height="34"  fill="#9580C4" clip-path="url(#cc3)"/>
+      <text x="263" y="502" text-anchor="middle" font-family="'Space Grotesk',sans-serif" font-size="7" font-weight="700" letter-spacing="0.14em" fill="#AAAAAA">FIRM</text>
+
+      <!-- CALM -->
+      <rect x="304" y="418" width="56" height="100" rx="13" fill="#F3F2F0" stroke="#DDDDD8" stroke-width="1.2" filter="url(#f-card)"/>
+      <rect x="304" y="418" width="56" height="34"  fill="#CB7A6E" clip-path="url(#cc4)"/>
+      <text x="332" y="502" text-anchor="middle" font-family="'Space Grotesk',sans-serif" font-size="7" font-weight="700" letter-spacing="0.14em" fill="#AAAAAA">CALM</text>
+    </svg>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-strip">
+  <div class="marquee-inner">
+    <span>HYDRA</span><span class="dot">·</span>
+    <span>GLOW</span><span class="dot">·</span>
+    <span>FIRM</span><span class="dot">·</span>
+    <span>CLEAR</span><span class="dot">·</span>
+    <span>CALM</span><span class="dot">·</span>
+    <span>Buy once. Swap forever.</span><span class="dot">·</span>
+    <span>Pull. Cut. Apply.</span><span class="dot">·</span>
+    <span>HYDRA</span><span class="dot">·</span>
+    <span>GLOW</span><span class="dot">·</span>
+    <span>FIRM</span><span class="dot">·</span>
+    <span>CLEAR</span><span class="dot">·</span>
+    <span>CALM</span><span class="dot">·</span>
+    <span>Buy once. Swap forever.</span><span class="dot">·</span>
+    <span>Pull. Cut. Apply.</span><span class="dot">·</span>
+  </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<section class="how-it-works" id="how-it-works">
+  <div class="section-header">
+    <span class="label">Usage</span>
+    <h2>Three steps. That's it.</h2>
+  </div>
+  <div class="steps">
+    <div class="step">
+      <span class="step-num">01</span>
+      <div class="step-icon">
+        <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg" width="44" height="44">
+          <rect x="18" y="8" width="16" height="36" rx="6" stroke="currentColor" stroke-width="1.6"/>
+          <rect x="18" y="8" width="16" height="12" rx="6" fill="currentColor" opacity="0.14"/>
+          <line x1="18" y1="20" x2="34" y2="20" stroke="currentColor" stroke-width="1.2" opacity="0.35"/>
+          <circle cx="8"  cy="26" r="2.5" fill="currentColor" opacity="0.18"/>
+          <circle cx="44" cy="26" r="2.5" fill="currentColor" opacity="0.18"/>
+          <circle cx="26" cy="44" r="3"   fill="currentColor" opacity="0.65"/>
+        </svg>
+      </div>
+      <h3>Choose your formula</h3>
+      <p>Pick the tape your skin needs today. Oily day? CLEAR. Need to glow? GLOW. Your skin changes — your tape can too.</p>
+    </div>
+    <div class="step">
+      <span class="step-num">02</span>
+      <div class="step-icon">
+        <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg" width="44" height="44">
+          <rect x="18" y="22" width="16" height="26" rx="5" stroke="currentColor" stroke-width="1.6"/>
+          <rect x="20" y="8"  width="12" height="20" rx="4" stroke="currentColor" stroke-width="1.5"/>
+          <rect x="20" y="8"  width="12" height="7"  rx="4" fill="currentColor" opacity="0.18"/>
+          <path d="M26,28 L26,34" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2,2"/>
+          <path d="M23,31 L26,36 L29,31" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <h3>Pop it into the dispenser</h3>
+      <p>Slot the cartridge into the top of your TAPÉ dispenser. It clicks in. No fuss, no mess, no syringes.</p>
+    </div>
+    <div class="step">
+      <span class="step-num">03</span>
+      <div class="step-icon">
+        <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg" width="44" height="44">
+          <ellipse cx="26" cy="28" rx="16" ry="20" stroke="currentColor" stroke-width="1.4" opacity="0.28"/>
+          <rect x="12" y="18" width="28" height="6" rx="3" fill="currentColor" opacity="0.14" stroke="currentColor" stroke-width="1.2"/>
+          <rect x="15" y="28" width="22" height="5" rx="2.5" fill="currentColor" opacity="0.11" stroke="currentColor" stroke-width="1.1"/>
+          <rect x="18" y="37" width="16" height="4" rx="2" fill="currentColor" opacity="0.09" stroke="currentColor" stroke-width="1"/>
+        </svg>
+      </div>
+      <h3>Pull, cut, apply</h3>
+      <p>Draw out your desired length, cut with the built-in cutter, and press to your skin. Layer formulas across different zones.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FORMULAS -->
+<section class="formulas" id="formulas">
+  <div class="section-header">
+    <div>
+      <span class="label">The Range</span>
+      <h2>Five formulas. One device.</h2>
+    </div>
+    <a href="preorder.html" class="btn-outline">Reserve Yours</a>
+  </div>
+  <div class="formula-grid">
+    <div class="formula-card">
+      <div class="formula-swatch" style="background:#6FB35C;"></div>
+      <div class="formula-body">
+        <div class="formula-name">HYDRA</div>
+        <div class="formula-ingredient">Hyaluronic Acid (3 weights) + Ceramides</div>
+        <span class="formula-tag">Dry · Dehydrated</span>
+      </div>
+    </div>
+    <div class="formula-card">
+      <div class="formula-swatch" style="background:#D4A830;"></div>
+      <div class="formula-body">
+        <div class="formula-name">GLOW</div>
+        <div class="formula-ingredient">Vitamin C (15%) + Niacinamide</div>
+        <span class="formula-tag">Dull · Uneven</span>
+      </div>
+    </div>
+    <div class="formula-card">
+      <div class="formula-swatch" style="background:#9580C4;"></div>
+      <div class="formula-body">
+        <div class="formula-name">FIRM</div>
+        <div class="formula-ingredient">Encapsulated Retinol + Matrixyl</div>
+        <span class="formula-tag">Mature · Fine Lines</span>
+      </div>
+    </div>
+    <div class="formula-card">
+      <div class="formula-swatch" style="background:#5A9EC0;"></div>
+      <div class="formula-body">
+        <div class="formula-name">CLEAR</div>
+        <div class="formula-ingredient">2% Salicylic Acid + Zinc PCA</div>
+        <span class="formula-tag">Oily · Blemish-prone</span>
+      </div>
+    </div>
+    <div class="formula-card">
+      <div class="formula-swatch" style="background:#CB7A6E;"></div>
+      <div class="formula-body">
+        <div class="formula-name">CALM</div>
+        <div class="formula-ingredient">Centella Asiatica + Beta-Glucan</div>
+        <span class="formula-tag">Sensitive · Redness</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEVICE -->
+<section class="device-section" id="device">
+  <div>
+    <span class="label">The Device</span>
+    <h2>You buy this once.</h2>
+    <p>The TAPÉ dispenser is the hardware — built to last. Every cartridge you ever pop in will work with it. No upgrades, no replacements. Just better formulas when you want them.</p>
+    <div class="device-specs">
+      <div class="device-spec">
+        <span class="device-spec-label">Material</span>
+        <span class="device-spec-value">Matte ABS + Recycled Stainless</span>
+      </div>
+      <div class="device-spec">
+        <span class="device-spec-label">Dimensions</span>
+        <span class="device-spec-value">72 × 28 × 18 mm</span>
+      </div>
+      <div class="device-spec">
+        <span class="device-spec-label">Cartridge fit</span>
+        <span class="device-spec-value">Universal — all TAPÉ formulas</span>
+      </div>
+      <div class="device-spec">
+        <span class="device-spec-label">Cutter</span>
+        <span class="device-spec-value">Integrated stainless serrated edge</span>
+      </div>
+      <div class="device-spec">
+        <span class="device-spec-label">Travel safe</span>
+        <span class="device-spec-value">TSA-compliant, click-lock lid</span>
+      </div>
+    </div>
+  </div>
+  <div class="device-visual">
+    <svg viewBox="0 0 300 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:260px;">
+      <defs>
+        <clipPath id="dev-clip"><rect x="110" y="50" width="80" height="290" rx="22"/></clipPath>
+        <filter id="dev-sh"><feDropShadow dx="0" dy="10" stdDeviation="24" flood-color="#000" flood-opacity="0.10"/></filter>
+      </defs>
+      <rect x="110" y="50" width="80" height="290" rx="22" fill="#F3F2F0" stroke="#DDDDD8" stroke-width="1.5" filter="url(#dev-sh)"/>
+      <rect x="116" y="56" width="68" height="50" rx="16" fill="#E8E8E6" stroke="#DADAD6" stroke-width="1" opacity="0.65"/>
+      <text x="150" y="85" text-anchor="middle" font-family="'Space Grotesk',sans-serif" font-size="6.5" font-weight="600" letter-spacing="0.12em" fill="#BBBBB8">SLOT</text>
+      <rect x="126" y="130" width="48" height="116" rx="8" fill="#EAEAE8" stroke="#DEDEDE" stroke-width="1" opacity="0.7"/>
+      <circle cx="150" cy="188" r="22" fill="none" stroke="#D4D4D0" stroke-width="1.4"/>
+      <circle cx="150" cy="188" r="9" fill="#D0D0CC"/>
+      <text x="150" y="235" text-anchor="middle" font-family="'Space Grotesk',sans-serif" font-size="6" font-weight="600" letter-spacing="0.1em" fill="#C0C0BC">30 M ROLL</text>
+      <text x="150" y="276" text-anchor="middle" font-family="'Space Grotesk',sans-serif" font-size="9" font-weight="700" letter-spacing="0.22em" fill="#C8C8C4">TAPÉ</text>
+      <rect x="126" y="322" width="48" height="7" rx="3.5" fill="#DDDDD8"/>
+      <path d="M126,329 l4,6 l4,-5 l4,5 l4,-5 l4,5 l4,-5 l4,5 l4,-5 l4,5 l4,-5 l4,6" fill="none" stroke="#C8C8C4" stroke-width="1.3" stroke-linejoin="round"/>
+      <rect x="137" y="338" width="26" height="48" rx="9" fill="#EEEEEC" stroke="#E0E0DC" stroke-width="1"/>
+      <line x1="130" y1="360" x2="170" y2="360" stroke="#D0D0CC" stroke-width="0.8" stroke-dasharray="2,3"/>
+      <line x1="190" y1="80"  x2="224" y2="68"  stroke="#E0E0DC" stroke-width="1"/>
+      <text x="228" y="66" font-family="'Space Grotesk',sans-serif" font-size="7" font-weight="600" fill="#AAAAAA">Click-lock slot</text>
+      <line x1="190" y1="188" x2="224" y2="188" stroke="#E0E0DC" stroke-width="1"/>
+      <text x="228" y="186" font-family="'Space Grotesk',sans-serif" font-size="7" font-weight="600" fill="#AAAAAA">30 m roll</text>
+      <line x1="190" y1="333" x2="224" y2="333" stroke="#E0E0DC" stroke-width="1"/>
+      <text x="228" y="331" font-family="'Space Grotesk',sans-serif" font-size="7" font-weight="600" fill="#AAAAAA">Stainless cutter</text>
+    </svg>
+  </div>
+</section>
+
+<!-- MODEL -->
+<section class="model-section">
+  <span class="label">The Model</span>
+  <h2>Pay once for the device.<br>Refill forever.</h2>
+  <p>Like a great razor — invest in the tool once and just keep replacing what runs out.</p>
+  <div class="model-cards">
+    <div class="model-card">
+      <span class="model-badge">One-time purchase</span>
+      <div class="model-price">$49</div>
+      <div class="model-price-note">The TAPÉ Dispenser — yours forever</div>
+      <p>Compatible with every formula we'll ever make. No upgrades needed.</p>
+      <div class="model-perks">
+        <span class="model-perk">Matte recycled-plastic body</span>
+        <span class="model-perk">Universal cartridge slot</span>
+        <span class="model-perk">Built-in stainless cutter</span>
+        <span class="model-perk">Carry pouch included</span>
+      </div>
+    </div>
+    <div class="model-card">
+      <span class="model-badge">Refill as needed</span>
+      <div class="model-price">$18</div>
+      <div class="model-price-note">Per formula cartridge — any of the 5</div>
+      <p>30 metres of treatment tape per cartridge. Most people go through one per month.</p>
+      <div class="model-perks">
+        <span class="model-perk">All 5 formulas available individually</span>
+        <span class="model-perk">Subscribe and save 20%</span>
+        <span class="model-perk">Mix formulas in one order</span>
+        <span class="model-perk">Recyclable packaging</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <span class="label">Early Access</span>
+  <h2>Reserve the founding edition.</h2>
+  <p>First 500 members get the device at launch pricing, plus a free formula cartridge of their choice.</p>
+  <a href="preorder.html" class="btn-dark">Join the Waitlist</a>
+  <p class="cta-note">No payment now &nbsp;·&nbsp; Ships at launch &nbsp;·&nbsp; Cancel anytime</p>
+</section>
+
+<footer>
+  <a href="index.html" class="footer-logo">TAPÉ</a>
+  <ul class="footer-links">
+    <li><a href="#how-it-works">How It Works</a></li>
+    <li><a href="#formulas">Formulas</a></li>
+    <li><a href="#device">The Device</a></li>
+    <li><a href="preorder.html">Reserve</a></li>
+  </ul>
+  <span class="footer-copy">© 2026 TAPÉ. All rights reserved.</span>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 40));
+</script>
+</body>
+</html>
